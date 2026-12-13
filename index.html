@@ -184,8 +184,9 @@
           </p>
           <div class="pt-verified-seal" style="margin-top: 2rem; display: flex; justify-content: center;">
             <!-- Professional verification provided by Psychology Today -->
-            <a href="https://www.psychologytoday.com/profile/767042" class="sx-verified-seal"></a>
+            <a href="https://www.psychologytoday.com/profile/767042" class="sx-verified-seal" target="_blank" rel="noopener noreferrer"></a>
             <script type="text/javascript" src="https://member.psychologytoday.com/verified-seal.js" data-badge="13" data-id="767042" data-code="aHR0cHM6Ly93d3cucHN5Y2hvbG9neXRvZGF5LmNvbS9hcGkvdmVyaWZpZWQtc2VhbC9zZWFscy8xMy9wcm9maWxlLzc2NzA0Mj9jYWxsYmFjaz1zeGNhbGxiYWNr"></script>
+            <script>document.querySelectorAll("a.sx-verified-seal").forEach(function(a){function f(){if(a.getAttribute("target")!=="_blank"){a.setAttribute("target","_blank");}}new MutationObserver(f).observe(a,{attributes:true,attributeFilter:["target"]});f();});</script>
             <!-- End Verification -->
           </div>
         </div>

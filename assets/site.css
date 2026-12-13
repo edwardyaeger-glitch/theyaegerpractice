@@ -240,7 +240,7 @@
     }
     .hero-badge-mark {
       width: 54px; height: 54px; flex-shrink: 0;
-      background: url('assets/logo.png') center/contain no-repeat;
+      background: url('logo.png') center/contain no-repeat;
     }
     .hero-badge-text {
       font-family: var(--font-display); font-size: 1rem; line-height: 1.3;
