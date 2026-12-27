@@ -277,6 +277,19 @@
   margin-top: 28px;
 }
 
+.qe-seals {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 2rem;
+}
+
+.qe-glma,
+.qe-glma img {
+  display: block;
+}
+
 .qe-consultation {
   padding: 72px 28px;
   display: grid;
